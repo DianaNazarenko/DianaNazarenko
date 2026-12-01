@@ -1,38 +1,45 @@
-## Hi, I'm Diana 👋
+## Hi, I'm Diana. Kyiv, Ukraine.
 
-Web designer and Webflow developer from Kyiv, Ukraine. 6 years in design, freelancing since 2022. I handle both design and development of my projects: from the first layout to a live site with integrations. I also make motion and AI videos and automate the routine parts of a business: Telegram bots, CRM and email integrations, lead quizzes, analytics.
+I design websites and then build them myself.
+So the layout you approve is the site you get. Nobody "interprets" it on the way.
 
-### Websites
+Six years in design. Freelance since 2022. Also videos. Also bots.
 
-| Project | What I did |
+### Sites I designed and built
+
+| Site | What's there |
 |---|---|
-| [jef.company](https://jef.company) | Law firm website: design and development on Webflow |
-| [leclosion.life](https://leclosion.life) | Beauty salon website: design and development on Webflow, online booking via Salonkee |
-| [leader-school.com](https://leader-school.com) | School website: design and development |
-| Angio Nova | Design and development on Webflow, domain setup, Microsoft Clarity analytics |
-| Lead quiz | Design and development of a Webflow quiz with a website price calculator, tracked with Clarity and an ads pixel |
-| Portfolio | Design and development of my portfolio in a retro "desktop 2005" style, hosted on Vercel |
-| [ut-group.com.ua](https://ut-group.com.ua) | Turbocharger store: detailed site audit, specs for the developers, fixes on the live site |
-| [mandrapetrichor.com](https://mandrapetrichor.com) | Cottage rentals: UX/UI audit for mobile and desktop with a presentation for the client |
+| [jef.company](https://jef.company) | Law firm. Design and Webflow |
+| [leclosion.life](https://leclosion.life) | Beauty salon. Clients book a visit right on the site via Salonkee |
+| [leader-school.com](https://leader-school.com) | School. Design and development |
+| Angio Nova | Webflow site. I connected the domain and set up Clarity to see how people actually use it |
+| My quiz | A few questions, and it tells you what your website will cost. I run ads to it |
+| My portfolio | Looks like a computer desktop from 2005. On purpose |
 
-### Automation
+### Sites I took apart
 
-| What | How |
+| Site | What I did |
 |---|---|
-| Telegram bots | Bot that receives leads from my site; knowledge base bot for warehouse staff: call recordings → AI summary → confirmation → Notion |
-| CRM and email | HubSpot and SendPulse integrations, email sequences, automatic product delivery after payment |
-| Link checker | Script that opens lists of links through geo proxies to check how sites look from other countries and whether Telegram notifications arrive |
-| Analytics | Microsoft Clarity, GA4, ad pixels, conversion tracking |
+| [ut-group.com.ua](https://ut-group.com.ua) | Turbocharger shop. Went through the whole site, wrote specs for the developers, then fixed part of it myself |
+| [mandrapetrichor.com](https://mandrapetrichor.com) | Cottage rentals. Checked every screen on phone and desktop, sent the client a presentation of what breaks |
+
+### Boring stuff I automate
+
+| Where | What |
+|---|---|
+| Telegram | A bot that brings leads from my site. And one that takes call recordings, makes a summary, waits for "yes, that's right" and saves it to Notion. Staff stop asking the same 1C questions |
+| HubSpot, SendPulse | Forms, email sequences, the product goes out by itself after payment |
+| Link checker | My own script. Opens a list of links through proxies in other countries, so I see what a foreign visitor sees and whether the Telegram notification really arrived |
+| Analytics | Clarity, GA4, ad pixels. I'd rather watch session recordings than guess |
 
 ### Video
 
-Motion design, presentations and long AI videos where one character stays consistent for 20+ minutes.
-[My videos](https://www.youtube.com/@Dian_advokat) · [Kod Istorii channel](https://www.youtube.com/@Kod_Istorii-ua)
+Motion design, presentations, and long AI videos where one character keeps the same face for 20+ minutes. (Harder than it sounds.)
 
-### Tools
+[My videos](https://www.youtube.com/@Dian_advokat) · [Kod Istorii](https://www.youtube.com/@Kod_Istorii-ua)
 
-Webflow · Vercel · HubSpot · SendPulse · Notion · Telegram bots · Microsoft Clarity · GA4. Learning WordPress, Shopify and Framer.
-
-### Contact
+### Say hi
 
 [LinkedIn](https://www.linkedin.com/in/diana-advokatova) · [Telegram](https://t.me/dd_dia)
+
+P.S. Learning WordPress, Shopify and Framer. Slowly, but learning.

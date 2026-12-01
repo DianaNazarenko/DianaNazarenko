@@ -1,19 +1,19 @@
 ## Hi, I'm Diana 👋
 
-Web designer and Webflow developer from Kyiv, Ukraine. 6 years in design, freelancing since 2022. I design and build websites, make motion and AI videos, and automate the routine parts of a business: Telegram bots, CRM and email integrations, lead quizzes, analytics.
+Web designer and Webflow developer from Kyiv, Ukraine. 6 years in design, freelancing since 2022. I handle both design and development of my projects: from the first layout to a live site with integrations. I also make motion and AI videos and automate the routine parts of a business: Telegram bots, CRM and email integrations, lead quizzes, analytics.
 
 ### Websites
 
 | Project | What I did |
 |---|---|
-| [jef.company](https://jef.company) | Law firm website, design and Webflow build |
-| [leclosion.life](https://leclosion.life) | Beauty salon website on Webflow with online booking via Salonkee |
-| [leader-school.com](https://leader-school.com) | School website |
+| [jef.company](https://jef.company) | Law firm website: design and development on Webflow |
+| [leclosion.life](https://leclosion.life) | Beauty salon website: design and development on Webflow, online booking via Salonkee |
+| [leader-school.com](https://leader-school.com) | School website: design and development |
+| Angio Nova | Design and development on Webflow, domain setup, Microsoft Clarity analytics |
+| Lead quiz | Design and development of a Webflow quiz with a website price calculator, tracked with Clarity and an ads pixel |
+| Portfolio | Design and development of my portfolio in a retro "desktop 2005" style, hosted on Vercel |
 | [ut-group.com.ua](https://ut-group.com.ua) | Turbocharger store: detailed site audit, specs for the developers, fixes on the live site |
 | [mandrapetrichor.com](https://mandrapetrichor.com) | Cottage rentals: UX/UI audit for mobile and desktop with a presentation for the client |
-| Angio Nova | Webflow site, domain setup, Microsoft Clarity analytics |
-| Lead quiz | Webflow quiz with a website price calculator, tracked with Clarity and an ads pixel |
-| Portfolio | My own portfolio in a retro "desktop 2005" style, hosted on Vercel |
 
 ### Automation
 

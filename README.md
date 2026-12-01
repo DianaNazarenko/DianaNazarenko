@@ -1,4 +1,4 @@
-## Hi, I'm Diana. Kyiv, Ukraine.
+## Hi, I'm Diana Advokatova. Kyiv, Ukraine.
 
 I design websites and then build them myself.
 So the layout you approve is the site you get. Nobody "interprets" it on the way.
